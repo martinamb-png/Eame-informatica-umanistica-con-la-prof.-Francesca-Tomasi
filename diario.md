@@ -19,4 +19,4 @@ Alla fine del corso questo diario diventa un documento utile a descrivere cosa h
 | 1/12/2026 | 12 | Modulo 3 - Visualizzazioni e WCAG | --- |
 | 3/12/2026 | 13 | Modulo 3 - Rivediamo esercizio 3, testiamo visualizzazioni e capiamo cosa ci manca | --- |
 | 14/12/2026 | 14 | Modulo 4 - Documentazione e laboratorio di scrittura | --- |
-| 15/12/2026 | 15 | Modulo 4 - Ultima lezione di recap  | --- |
+| 15/12/2026 | 15 | Modulo 4 - Ultima lezione di recap  | tirando le somme penso che il corso sia andato bene e le lezioni erano chiare. Per me son risultati difficili certi passaggi, banalmente all'inzio mi era totalemnte sconosicuto il significato di markdown e ho impiegato del tempo per capire il funzionamneto di github. |
